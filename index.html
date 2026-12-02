@@ -9,7 +9,7 @@
   <meta property="og:description" content="Desenvolvimento, eletrônica, fotografia, vídeo e comunicação.">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=51">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -49,7 +49,7 @@
       <img class="portrait" src="assets/foto.jpg" width="1109" height="1374" alt="Retrato de Paulo César Almeida Ferreira">
       <div class="prose">
       <p>Sou desenvolvedor e técnico em formação em Cafeicultura, de Campos Gerais, no Sul de Minas. Tenho 22 anos e programo desde os 15, quando comecei com projetos em Lua.</p>
-      <p>Gosto de levar uma ideia do começo ao fim. Desenvolvo sistemas web, integro eletrônica com ESP32 e produzo fotos e vídeos para apresentar o resultado.</p>
+      <p>Gosto de levar uma ideia do começo ao fim. Desenvolvo sistemas web, integro eletrônica com ESP32 e produzo fotos e vídeos, também com drone, para apresentar o resultado.</p>
       <p>Meu foco está onde a tecnologia encontra o campo. Como administrador na SMRT Agro e estudante no IFSULDEMINAS, aplico essa vivência no Kaldi, um sistema de gerenciamento para fazendas de café.</p>
       <p>Sou curioso, aprendo rápido e estou aberto a vagas, parcerias e novos projetos.</p>
     </div>
@@ -76,13 +76,13 @@
         </div>
       </article>
 <article class="project card" data-cat="dev">
-        <div class="cover logo-capa"><img src="assets/projetos/kaldi.png" alt="Logotipo do Kaldi" loading="lazy"></div>
+        <div class="cover"><img src="assets/projetos/kaldi.jpg" alt="Página do Kaldi com o painel da fazenda" loading="lazy"></div>
         <div class="info">
           <p class="area">Desenvolvimento</p>
           <h3>Kaldi</h3>
           <p>Sistema de gerenciamento para fazendas de café: talhões, pulverização, adubação, estoque, notas fiscais, mapa e clima.</p>
           <p class="tools"><span>Python</span><span>Flask</span><span>PostgreSQL</span></p>
-          <a href="https://github.com/PaulinhoProjects/FazendaCafe" target="_blank" rel="noopener">Ver código no GitHub</a>
+          <p class="links"><a href="https://kaldi.streamingpc.site/" target="_blank" rel="noopener">Conhecer o Kaldi</a><a href="https://github.com/PaulinhoProjects/FazendaCafe" target="_blank" rel="noopener">Código</a></p>
         </div>
       </article>
 <article class="project card" data-cat="audiovisual">
@@ -120,14 +120,31 @@
 
   <section id="fotos">
     <h2><span>03</span>Pelas minhas lentes</h2>
-    <p class="sub">Seleção da cobertura do Desperta 2026. <a href="https://www.flickr.com/photos/204905272@N02/albums/72177720335480857" target="_blank" rel="noopener">Ver o álbum completo</a></p>
+    <p class="sub">Fotos aéreas, cafezal e cobertura de eventos. <a href="https://www.instagram.com/paulo.c.a.f/" target="_blank" rel="noopener">Mais no Instagram</a> e no <a href="https://www.flickr.com/photos/204905272@N02/albums/72177720335480857" target="_blank" rel="noopener">álbum do Desperta 2026</a></p>
+    <div class="filters"><button type="button" class="chip" data-aba="drone" aria-pressed="true">Com drone</button><button type="button" class="chip" data-aba="cafe" aria-pressed="false">Café e campo</button><button type="button" class="chip" data-aba="evento" aria-pressed="false">Eventos</button><button type="button" class="chip" data-aba="lugar" aria-pressed="false">Lugares</button></div>
     <div class="galeria">
-      <button type="button" class="foto" style="--r:1.778"><img src="assets/desperta/07.jpg" alt="Público na praça durante a noite do evento" loading="lazy" width="800" height="450"></button>
-      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/09.jpg" alt="Equipe no palco do Desperta" loading="lazy" width="450" height="800"></button>
-      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/11.jpg" alt="Cantores com violão no palco" loading="lazy" width="450" height="800"></button>
-      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/08.jpg" alt="Baterista em frente ao painel do evento" loading="lazy" width="450" height="800"></button>
-      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/14.jpg" alt="Músico tocando bateria sob luz amarela" loading="lazy" width="450" height="800"></button>
-      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/19.jpg" alt="Palco visto do alto numa noite de chuva" loading="lazy" width="450" height="800"></button>
+      <button type="button" class="foto" data-g="drone"><img src="assets/galeria/drone-20.jpg" alt="Vista aérea de lavouras" loading="lazy"></button>
+      <button type="button" class="foto" data-g="drone"><img src="assets/galeria/drone-4.jpg" alt="Vista aérea da cidade" loading="lazy"></button>
+      <button type="button" class="foto" data-g="drone"><img src="assets/galeria/drone-17.jpg" alt="Pôr do sol sobre a represa, visto do alto" loading="lazy"></button>
+      <button type="button" class="foto" data-g="drone"><img src="assets/galeria/drone-1.jpg" alt="Barco na represa, visto de cima" loading="lazy"></button>
+      <button type="button" class="foto" data-g="drone"><img src="assets/galeria/drone-3.jpg" alt="Península com casa na represa" loading="lazy"></button>
+      <button type="button" class="foto" data-g="drone"><img src="assets/galeria/drone-24.jpg" alt="Sede de fazenda cercada de cafezal" loading="lazy"></button>
+      <button type="button" class="foto" data-g="cafe"><img src="assets/galeria/cafe-34.jpg" alt="Cafezal com o sol da manhã" loading="lazy"></button>
+      <button type="button" class="foto" data-g="cafe"><img src="assets/galeria/cafe-21.jpg" alt="Classificação de grãos de café" loading="lazy"></button>
+      <button type="button" class="foto" data-g="cafe"><img src="assets/galeria/cafe-28.jpg" alt="Cafeteria Starbucks entre pés de café" loading="lazy"></button>
+      <button type="button" class="foto" data-g="cafe"><img src="assets/galeria/cafe-27.jpg" alt="Drone agrícola em demonstração" loading="lazy"></button>
+      <button type="button" class="foto" data-g="evento"><img src="assets/desperta/07.jpg" alt="Público na praça durante a noite do evento" loading="lazy"></button>
+      <button type="button" class="foto" data-g="evento"><img src="assets/desperta/09.jpg" alt="Equipe no palco do Desperta" loading="lazy"></button>
+      <button type="button" class="foto" data-g="evento"><img src="assets/desperta/11.jpg" alt="Cantores com violão no palco" loading="lazy"></button>
+      <button type="button" class="foto" data-g="evento"><img src="assets/desperta/08.jpg" alt="Baterista em frente ao painel do evento" loading="lazy"></button>
+      <button type="button" class="foto" data-g="evento"><img src="assets/desperta/14.jpg" alt="Músico tocando bateria sob luz amarela" loading="lazy"></button>
+      <button type="button" class="foto" data-g="evento"><img src="assets/desperta/19.jpg" alt="Palco visto do alto numa noite de chuva" loading="lazy"></button>
+      <button type="button" class="foto" data-g="lugar"><img src="assets/galeria/lugar-13.jpg" alt="Avenida em São Paulo sob céu azul" loading="lazy"></button>
+      <button type="button" class="foto" data-g="lugar"><img src="assets/galeria/lugar-30.jpg" alt="Represa vista do píer" loading="lazy"></button>
+      <button type="button" class="foto" data-g="lugar"><img src="assets/galeria/lugar-32.jpg" alt="Barco na água ao fim da tarde" loading="lazy"></button>
+      <button type="button" class="foto" data-g="lugar"><img src="assets/galeria/lugar-31.jpg" alt="Praça arborizada à noite" loading="lazy"></button>
+      <button type="button" class="foto" data-g="lugar"><img src="assets/galeria/lugar-14.jpg" alt="Basílica iluminada à noite" loading="lazy"></button>
+      <button type="button" class="foto" data-g="lugar"><img src="assets/galeria/lugar-15.jpg" alt="Catedral no centro de São Paulo" loading="lazy"></button>
     </div>
   </section>
   <dialog class="luz" aria-label="Foto ampliada">
@@ -141,7 +158,7 @@
       <div class="card skill"><h3>Desenvolvimento</h3><ul><li>Python, Flask e Node.js</li><li>JavaScript, HTML e CSS</li><li>PostgreSQL e SQLite</li><li>Git, GitHub e Lua</li></ul></div>
       <div class="card skill"><h3>Eletrônica</h3><ul><li>Microcontroladores ESP32</li><li>Firmware de coleta de dados</li><li>Internet das Coisas</li></ul></div>
       <div class="card skill"><h3>Design</h3><ul><li>Layout de sites</li><li>Interfaces responsivas</li></ul></div>
-      <div class="card skill"><h3>Audiovisual</h3><ul><li>Fotografia</li><li>Captação de vídeo</li><li>Edição</li><li>Cobertura de eventos</li></ul></div>
+      <div class="card skill"><h3>Audiovisual</h3><ul><li>Fotografia</li><li>Captação de vídeo</li><li>Pilotagem de drone</li><li>Edição</li><li>Cobertura de eventos</li></ul></div>
       <div class="card skill"><h3>Marketing</h3><ul><li>Gestão de redes sociais</li><li>Divulgação de eventos</li><li>Comunicação</li></ul></div>
       <div class="card skill"><h3>Café</h3><ul><li>Classificação por tipo e bebida</li><li>Degustação</li><li>Colheita e pós-colheita</li></ul></div>
     </div>
@@ -181,6 +198,6 @@
 </main>
 
 <footer>© <span id="year"></span> Paulo César Almeida Ferreira</footer>
-<script src="script.js?v=20"></script>
+<script src="script.js?v=51"></script>
 </body>
 </html>

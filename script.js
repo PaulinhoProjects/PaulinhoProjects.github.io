@@ -1,5 +1,5 @@
 // Filtro de projetos
-const chips = document.querySelectorAll('.chip');
+const chips = document.querySelectorAll('.chip[data-filter]');
 const projects = document.querySelectorAll('.project');
 chips.forEach(chip => chip.addEventListener('click', () => {
   const f = chip.dataset.filter;
@@ -128,7 +128,8 @@ addEventListener('scroll', rolagem, { passive: true });
 rolagem();
 
 // Galeria ampliada
-const fotos = [...document.querySelectorAll('.foto img')];
+const todas = [...document.querySelectorAll('.foto img')];
+let fotos = todas;
 const luz = document.querySelector('.luz');
 let atualFoto = 0;
 function mostrar(i) {
@@ -137,7 +138,7 @@ function mostrar(i) {
   nova.removeAttribute('width'); nova.removeAttribute('height'); nova.loading = 'eager';
   luz.querySelector('img').replaceWith(nova);
 }
-fotos.forEach((img, i) => img.parentElement.addEventListener('click', () => { mostrar(i); luz.showModal(); }));
+todas.forEach(img => img.parentElement.addEventListener('click', () => { mostrar(fotos.indexOf(img)); luz.showModal(); }));
 luz.querySelectorAll('[data-passo]').forEach(b => b.addEventListener('click', () => mostrar(atualFoto + Number(b.dataset.passo))));
 luz.querySelector('[data-fechar]').addEventListener('click', () => luz.close());
 luz.addEventListener('click', e => { if (e.target === luz) luz.close(); });
@@ -149,7 +150,7 @@ document.querySelectorAll('.foto').forEach(el => { el.classList.add('rv'); obser
 
 // Frase que se digita na abertura
 const alvo = document.getElementById('typed');
-const frases = ['software', 'projetos eletrônicos', 'fotos e vídeos', 'design', 'marketing'];
+const frases = ['software', 'projetos eletrônicos', 'fotos e vídeos', 'imagens com drone', 'design', 'marketing'];
 if (!calmo) {
   let f = 0, n = frases[0].length, apagando = true;
   const passo = () => {
@@ -162,3 +163,14 @@ if (!calmo) {
   };
   setTimeout(passo, 1800);
 }
+
+// Abas da galeria
+const abas = document.querySelectorAll('[data-aba]');
+function abrirAba(g) {
+  abas.forEach(b => b.setAttribute('aria-pressed', b.dataset.aba === g));
+  todas.forEach(img => img.parentElement.hidden = img.parentElement.dataset.g !== g);
+  fotos = todas.filter(img => !img.parentElement.hidden);
+  document.querySelector('.galeria').dataset.atual = g;
+}
+abas.forEach(b => b.addEventListener('click', () => abrirAba(b.dataset.aba)));
+abrirAba('drone');
