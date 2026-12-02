@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paulo César Almeida Ferreira | Portfólio</title>
+  <meta name="description" content="Desenvolvimento, eletrônica, fotografia, vídeo e comunicação. Campos Gerais, MG.">
+  <meta property="og:title" content="Paulo César Almeida Ferreira | Portfólio">
+  <meta property="og:description" content="Desenvolvimento, eletrônica, fotografia, vídeo e comunicação.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=21">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <a href="#inicio" class="logo">PC<span>.</span></a>
+  <button type="button" class="menu-btn" aria-expanded="false">Menu</button>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#fotos">Fotos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero-wrap">
+    <canvas id="relevo" aria-hidden="true"></canvas>
+    <section id="inicio" class="hero">
+      <p class="ola">Olá, eu sou</p>
+      <h1>Paulo César</h1>
+      <p class="faco">Eu faço <span id="typed">software</span><i aria-hidden="true">|</i></p>
+      <p class="lead">Da linha de código ao circuito, da câmera à campanha: crio projetos que unem tecnologia e comunicação.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn" href="#contato">Fale comigo</a>
+      </div>
+    </section>
+  </div>
+  <div class="ticker" aria-hidden="true"><div><span>Python</span><span>Flask</span><span>Node.js</span><span>JavaScript</span><span>PostgreSQL</span><span>SQLite</span><span>ESP32</span><span>IoT</span><span>Git</span><span>Lua</span><span>Fotografia</span><span>Edição de vídeo</span><span>Redes sociais</span><span>Python</span><span>Flask</span><span>Node.js</span><span>JavaScript</span><span>PostgreSQL</span><span>SQLite</span><span>ESP32</span><span>IoT</span><span>Git</span><span>Lua</span><span>Fotografia</span><span>Edição de vídeo</span><span>Redes sociais</span></div></div>
+
+  <section id="sobre">
+    <h2><span>01</span>Sobre mim</h2>
+    <div class="about">
+      <img class="portrait" src="assets/foto.jpg" width="1109" height="1374" alt="Retrato de Paulo César Almeida Ferreira">
+      <div class="prose">
+      <p>Sou desenvolvedor e técnico em formação em Cafeicultura, de Campos Gerais, no Sul de Minas. Tenho 22 anos e programo desde os 15, quando comecei com projetos em Lua.</p>
+      <p>Gosto de levar uma ideia do começo ao fim. Desenvolvo sistemas web, integro eletrônica com ESP32 e produzo fotos e vídeos para apresentar o resultado.</p>
+      <p>Meu foco está onde a tecnologia encontra o campo. Como administrador na SMRT Agro e estudante no IFSULDEMINAS, aplico essa vivência no Kaldi, um sistema de gerenciamento para fazendas de café.</p>
+      <p>Sou curioso, aprendo rápido e estou aberto a vagas, parcerias e novos projetos.</p>
+    </div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2><span>02</span>Projetos</h2>
+    <div class="filters">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">Todos</button>
+      <button type="button" class="chip" data-filter="dev" aria-pressed="false">Desenvolvimento</button>
+      <button type="button" class="chip" data-filter="eletronica" aria-pressed="false">Eletrônica</button>
+      <button type="button" class="chip" data-filter="audiovisual" aria-pressed="false">Audiovisual</button>
+    </div>
+    <div class="projects">
+      <article class="project card" data-cat="dev eletronica">
+        <div class="cover"><img src="assets/projetos/estacao.jpg" alt="Painel web da estação meteorológica" loading="lazy"></div>
+        <div class="info">
+          <p class="area">Eletrônica e desenvolvimento</p>
+          <h3>Estação Meteorológica</h3>
+          <p>Um ESP32 coleta os dados, um servidor guarda o histórico e um painel web mostra as leituras.</p>
+          <p class="tools"><span>ESP32</span><span>Node.js</span><span>SQLite</span></p>
+          <a href="https://github.com/PaulinhoProjects/EstacaoMeteorologica" target="_blank" rel="noopener">Ver código no GitHub</a>
+        </div>
+      </article>
+<article class="project card" data-cat="dev">
+        <div class="cover logo-capa"><img src="assets/projetos/kaldi.png" alt="Logotipo do Kaldi" loading="lazy"></div>
+        <div class="info">
+          <p class="area">Desenvolvimento</p>
+          <h3>Kaldi</h3>
+          <p>Sistema de gerenciamento para fazendas de café: talhões, pulverização, adubação, estoque, notas fiscais, mapa e clima.</p>
+          <p class="tools"><span>Python</span><span>Flask</span><span>PostgreSQL</span></p>
+          <a href="https://github.com/PaulinhoProjects/FazendaCafe" target="_blank" rel="noopener">Ver código no GitHub</a>
+        </div>
+      </article>
+<article class="project card" data-cat="audiovisual">
+        <div class="cover"><img src="assets/projetos/../desperta/07.jpg" alt="Foto do evento Desperta 2026" loading="lazy"></div>
+        <div class="info">
+          <p class="area">Fotografia</p>
+          <h3>Desperta 2026</h3>
+          <p>Registro fotográfico oficial do evento do EJC, com apoio da Paróquia N. S. do Carmo. Álbum com 199 fotos.</p>
+          <p class="tools"><span>Cobertura de evento</span></p>
+          <a href="https://www.flickr.com/photos/204905272@N02/albums/72177720335480857" target="_blank" rel="noopener">Ver álbum no Flickr</a>
+        </div>
+      </article>
+<article class="project card" data-cat="dev">
+        <div class="cover"><img src="assets/projetos/casamento.jpg" alt="Tela do convite no site de casamento (demonstração)" loading="lazy"></div>
+        <div class="info">
+          <p class="area">Desenvolvimento</p>
+          <h3>Site de Casamento</h3>
+          <p>Confirmação de presença por QR Code, lista de presentes com Pix e cartão e painel para os noivos.</p>
+          <p class="tools"><span>Node.js</span><span>SQLite</span><span>JavaScript</span></p>
+          <a href="https://github.com/PaulinhoProjects/site-casamento" target="_blank" rel="noopener">Ver código no GitHub</a>
+        </div>
+      </article>
+<article class="project card" data-cat="dev">
+        <div class="cover"><img src="assets/projetos/paroquia.jpg" alt="Página inicial do template para paróquias" loading="lazy"></div>
+        <div class="info">
+          <p class="area">Desenvolvimento</p>
+          <h3>Site para Paróquias</h3>
+          <p>Template responsivo com horários de missas, comunidades, clero, eventos e contato.</p>
+          <p class="tools"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+          <a href="https://github.com/PaulinhoProjects/site-paroquia-template" target="_blank" rel="noopener">Ver código no GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="fotos">
+    <h2><span>03</span>Pelas minhas lentes</h2>
+    <p class="sub">Seleção da cobertura do Desperta 2026. <a href="https://www.flickr.com/photos/204905272@N02/albums/72177720335480857" target="_blank" rel="noopener">Ver o álbum completo</a></p>
+    <div class="galeria">
+      <button type="button" class="foto" style="--r:1.778"><img src="assets/desperta/07.jpg" alt="Público na praça durante a noite do evento" loading="lazy" width="800" height="450"></button>
+      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/09.jpg" alt="Equipe no palco do Desperta" loading="lazy" width="450" height="800"></button>
+      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/11.jpg" alt="Cantores com violão no palco" loading="lazy" width="450" height="800"></button>
+      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/08.jpg" alt="Baterista em frente ao painel do evento" loading="lazy" width="450" height="800"></button>
+      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/14.jpg" alt="Músico tocando bateria sob luz amarela" loading="lazy" width="450" height="800"></button>
+      <button type="button" class="foto" style="--r:0.562"><img src="assets/desperta/19.jpg" alt="Palco visto do alto numa noite de chuva" loading="lazy" width="450" height="800"></button>
+    </div>
+  </section>
+  <dialog class="luz" aria-label="Foto ampliada">
+    <img alt="">
+    <div><button type="button" data-passo="-1">Anterior</button><button type="button" data-fechar>Fechar</button><button type="button" data-passo="1">Próxima</button></div>
+  </dialog>
+
+  <section id="habilidades">
+    <h2><span>04</span>Habilidades</h2>
+    <div class="skills">
+      <div class="card skill"><h3>Desenvolvimento</h3><ul><li>Python, Flask e Node.js</li><li>JavaScript, HTML e CSS</li><li>PostgreSQL e SQLite</li><li>Git, GitHub e Lua</li></ul></div>
+      <div class="card skill"><h3>Eletrônica</h3><ul><li>Microcontroladores ESP32</li><li>Firmware de coleta de dados</li><li>Internet das Coisas</li></ul></div>
+      <div class="card skill"><h3>Design</h3><ul><li>Layout de sites</li><li>Interfaces responsivas</li></ul></div>
+      <div class="card skill"><h3>Audiovisual</h3><ul><li>Fotografia</li><li>Captação de vídeo</li><li>Edição</li><li>Cobertura de eventos</li></ul></div>
+      <div class="card skill"><h3>Marketing</h3><ul><li>Gestão de redes sociais</li><li>Divulgação de eventos</li><li>Comunicação</li></ul></div>
+      <div class="card skill"><h3>Café</h3><ul><li>Classificação por tipo e bebida</li><li>Degustação</li><li>Colheita e pós-colheita</li></ul></div>
+    </div>
+    <div class="term">
+        <div class="term-bar">paulo@campos-gerais: ~</div>
+        <div class="term-out" role="log"></div>
+        <form><label for="cmd">$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="digite ajuda"></form>
+        <div class="term-keys"><button type="button">sobre</button><button type="button">skills</button><button type="button">projetos</button><button type="button">contato</button><button type="button">limpar</button></div>
+      </div>
+  </section>
+
+  <section id="trajetoria">
+    <h2><span>05</span>Trajetória</h2>
+    <ol class="path">
+      <li><span class="when">2025 a 2027</span><div><h3>Técnico em Cafeicultura (EAD)</h3><p>IFSULDEMINAS, Campus Muzambinho. Em andamento.</p></div></li>
+      <li><span class="when">2026</span><div><h3>Agrishow, Ribeirão Preto</h3><p>Participação junto ao SENAR.</p></div></li>
+      <li><span class="when">Jan. 2026</span><div><h3>Classificação e Degustação de Café</h3><p>Treinamento presencial do SENAR em Campos Gerais, 40 horas, com o Sindicato dos Produtores Rurais.</p></div></li>
+      <li><span class="when">Jan. 2026</span><div><h3>Café do Sul de Minas com a Starbucks</h3><p>Participação em projeto para dar visibilidade ao café da região de Campos Gerais, com encontros e palestras em São Paulo.</p></div></li>
+      <li><span class="when">Desde 2023</span><div><h3>Administrador</h3><p>SMRT Agro, Campos Gerais.</p></div></li>
+    </ol>
+    <p class="note">Nas horas vagas, colaboro como voluntário na <a href="https://www.instagram.com/pnsdocarmo.cg/" target="_blank" rel="noopener">PASCOM da Paróquia N. S. do Carmo</a>.</p>
+  </section>
+
+  <section id="contato">
+    <h2><span>06</span>Contato</h2>
+    <div class="card contact">
+      <p>Para vagas, projetos ou cobertura de eventos.</p>
+    <a class="mail" href="mailto:paulocesarafcg@gmail.com">paulocesarafcg@gmail.com</a>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/5535999435756" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://www.linkedin.com/in/paulo-c%C3%A9sar-almeida-ferreira-584203222/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/PaulinhoProjects" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://instagram.com/paulo.c.a.f" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Paulo César Almeida Ferreira</footer>
+<script src="script.js?v=20"></script>
+</body>
+</html>
